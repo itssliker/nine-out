@@ -1,0 +1,10 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.netlify/
+*.jpg.tmp
+tests/*.jpg
+tests/*.png
+pipeline/src-data/
+pipeline/*.so

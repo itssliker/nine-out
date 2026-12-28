@@ -1,0 +1,12 @@
+{
+  "name": "nine-out",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build_web.mjs",
+    "start": "node tools/build_web.mjs --serve",
+    "test:setup": "pip install playwright && playwright install chromium",
+    "test": "cd tests && python3 classic_routes.py && python3 outbreak_exits.py",
+    "test:online": "node tools/build_web.mjs && cd tests && python3 online_three_browsers.py"
+  },
+  "devDependencies": { "three": "0.160.0", "peer": "^1.0.2", "peerjs": "1.5.4" }
+}
